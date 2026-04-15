@@ -1,0 +1,1 @@
+The retrieval service uses local embeddings and a FAISS index for semantic search. Documents are split into overlapping chunks so that related facts remain available during retrieval. Chunk identifiers are preserved to support traceable citations in responses.

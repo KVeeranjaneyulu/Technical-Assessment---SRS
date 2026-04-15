@@ -1,0 +1,10 @@
+version: '3.9'
+services:
+  guardrail_api:
+    build: ./problem_1_guardrail_pipeline
+    ports:
+      - "8000:8000"
+  rag_eval_api:
+    build: ./problem_2_rag_eval
+    ports:
+      - "8001:8001"

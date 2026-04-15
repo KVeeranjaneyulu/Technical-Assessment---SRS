@@ -1,0 +1,3 @@
+The anomaly review SLA is four business hours for high-severity alerts and one business day for medium-severity alerts. Review outcomes must be recorded in the incident tracker.
+
+When a generated answer has low faithfulness, the system should re-check the answer against the retrieved context before responding to the user.
